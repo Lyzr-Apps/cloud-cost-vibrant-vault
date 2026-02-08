@@ -1,0 +1,54 @@
+{
+  "agent_name": "cloudsight_support_agent_test2",
+  "agent_id": "6988eb331f4ba39f94846ebf",
+  "agent_purpose": "Test 2: Describes the Free, Pro, and Enterprise pricing tiers with details",
+  "description": "Test 2 response for CloudSight Support Agent - pricing plans query",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "answer": "string",
+        "topic": "string",
+        "suggested_action": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Here's a sample response based on CloudSight's capabilities.",
+      "data": {
+        "answer": "CloudSight provides powerful AWS cost intelligence tools, including real-time cost monitoring, ML-powered forecasting, anomaly detection, and customizable budget alerts (via Slack or email). Our platform features a unique zero-latency middleware architecture, ensuring no impact on your AWS workloads. You can get started in three simple steps: securely connect your AWS account, let CloudSight analyze your usage, and instantly access actionable cost insights and alerts. We offer a Free tier for basic monitoring, a Pro plan at $49/mo for advanced features, and custom Enterprise solutions. Feel free to try our free tier to explore these features, or schedule a demo if you have more advanced needs.",
+        "topic": "general",
+        "suggested_action": "Try the free tier or schedule a demo for personalized guidance."
+      }
+    },
+    "metadata": {
+      "agent_name": "CloudSight Support Agent",
+      "timestamp": "2024-06-14T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T20:01:55.110125",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Here's a sample response based on CloudSight's capabilities.",
+      "data": {
+        "answer": "CloudSight provides powerful AWS cost intelligence tools, including real-time cost monitoring, ML-powered forecasting, anomaly detection, and customizable budget alerts (via Slack or email). Our platform features a unique zero-latency middleware architecture, ensuring no impact on your AWS workloads. You can get started in three simple steps: securely connect your AWS account, let CloudSight analyze your usage, and instantly access actionable cost insights and alerts. We offer a Free tier for basic monitoring, a Pro plan at $49/mo for advanced features, and custom Enterprise solutions. Feel free to try our free tier to explore these features, or schedule a demo if you have more advanced needs.",
+        "topic": "general",
+        "suggested_action": "Try the free tier or schedule a demo for personalized guidance."
+      }
+    },
+    "metadata": {
+      "agent_name": "CloudSight Support Agent",
+      "timestamp": "2024-06-14T12:00:00Z"
+    }
+  }
+}

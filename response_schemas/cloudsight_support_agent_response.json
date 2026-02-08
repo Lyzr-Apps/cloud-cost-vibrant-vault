@@ -1,0 +1,54 @@
+{
+  "agent_name": "CloudSight Support Agent",
+  "agent_id": "6988eb331f4ba39f94846ebf",
+  "agent_purpose": "Answers visitor questions about CloudSight features, pricing, AWS integration, and technical architecture",
+  "description": "CloudSight Support Agent response schema with summary, detailed answer, topic classification, and suggested action fields",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "answer": "string",
+        "topic": "string",
+        "suggested_action": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Here's an example of how I can answer your CloudSight questions.",
+      "data": {
+        "answer": "CloudSight offers advanced AWS cost intelligence with real-time monitoring, ML-powered forecasting, anomaly detection, and actionable budget alerts via Slack or email. Our zero-latency architecture ensures no impact on your production systems, and we support multi-account visibility. You can start with our Free tier for basic monitoring or explore our Pro and Enterprise plans for advanced features and support. Getting started is simple\u2014just connect your AWS account, let us analyze your usage automatically, and receive instant insights and alerts.",
+        "topic": "general",
+        "suggested_action": "Try the free tier or schedule a demo to see CloudSight in action."
+      }
+    },
+    "metadata": {
+      "agent_name": "CloudSight Support Agent",
+      "timestamp": "2024-06-08T14:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T20:01:10.552235",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Here's an example of how I can answer your CloudSight questions.",
+      "data": {
+        "answer": "CloudSight offers advanced AWS cost intelligence with real-time monitoring, ML-powered forecasting, anomaly detection, and actionable budget alerts via Slack or email. Our zero-latency architecture ensures no impact on your production systems, and we support multi-account visibility. You can start with our Free tier for basic monitoring or explore our Pro and Enterprise plans for advanced features and support. Getting started is simple\u2014just connect your AWS account, let us analyze your usage automatically, and receive instant insights and alerts.",
+        "topic": "general",
+        "suggested_action": "Try the free tier or schedule a demo to see CloudSight in action."
+      }
+    },
+    "metadata": {
+      "agent_name": "CloudSight Support Agent",
+      "timestamp": "2024-06-08T14:00:00Z"
+    }
+  }
+}

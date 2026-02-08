@@ -1,0 +1,25 @@
+{
+  "workflow_name": "CloudSight AWS Cost Intelligence Platform",
+  "agents": [
+    {
+      "node_id": "cloudsight_support_agent",
+      "agent_name": "CloudSight Support Agent",
+      "agent_id": "6988eb331f4ba39f94846ebf",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_knowledge_base": true,
+      "rag_id": "6988eb1ede7de278e55d2d5c",
+      "rag_name": "cloudsightproductknowledgepx5r"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "CloudSight Product Knowledge",
+      "rag_id": "6988eb1ede7de278e55d2d5c",
+      "rag_name": "cloudsightproductknowledgepx5r",
+      "crawled_urls": ["https://aws.amazon.com/aws-cost-management/"]
+    }
+  ],
+  "status": "complete",
+  "created_at": "2026-02-08T00:00:00Z"
+}

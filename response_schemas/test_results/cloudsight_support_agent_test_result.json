@@ -1,0 +1,25 @@
+{
+  "agent_name": "CloudSight Support Agent",
+  "agent_id": "6988eb331f4ba39f94846ebf",
+  "test_message": "How does CloudSight connect to my AWS account? Is it secure?",
+  "expected_purpose": "Explains the 3-step onboarding process and security of AWS integration",
+  "timestamp": "2026-02-08T20:00:56.463138",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "CloudSight connects to your AWS account securely using a straightforward process.",
+      "data": {
+        "answer": "CloudSight connects to your AWS account through a secure onboarding process. Typically, you grant access by setting up an IAM role or user with read-only permissions dedicated to CloudSight. This ensures CloudSight only has the minimum necessary access to analyze your cost and usage data. All communications are encrypted, and no production or sensitive data is ever modified. Security best practices are followed throughout the integration to ensure your environment remains protected.",
+        "topic": "integration",
+        "suggested_action": "Try connecting your AWS account using the Free tier or contact us to schedule a security-focused demo."
+      }
+    },
+    "metadata": {
+      "agent_name": "CloudSight Support Agent",
+      "timestamp": "2024-06-13T16:36:58Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"CloudSight connects to your AWS account securely using a straightforward process.\",\n    \"data\": {\n      \"answer\": \"CloudSight connects to your AWS account through a secure onboarding process. Typically, you grant access by setting up an IAM role or user with read-only permissions dedicated to CloudSight. This ensures CloudSight only has the minimum necessary access to analyze your cost and usage data. All communications are encrypted, and no production or sensitive data is ever modified. Security best practices are followed throughout the integration to ensure your environment remains protected.\",\n      \"topic\": \"integration\",\n      \"suggested_action\": \"Try connecting your AWS account using the Free tier or contact us to schedule a security-focused demo.\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"CloudSight Support Agent\",\n    \"timestamp\": \"2024-06-13T16:36:58Z\"\n  }\n}"
+}

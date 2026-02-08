@@ -1,0 +1,34 @@
+{
+  "workflow_name": "CloudSight AWS Cost Intelligence Platform",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Chat Message",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "cloudsight_support_agent",
+      "type": "Agent",
+      "label": "CloudSight Support Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6988eb331f4ba39f94846ebf"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Agent Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "cloudsight_support_agent"
+    },
+    {
+      "source": "cloudsight_support_agent",
+      "target": "output_node"
+    }
+  ]
+}

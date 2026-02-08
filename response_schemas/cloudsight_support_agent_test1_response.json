@@ -1,0 +1,54 @@
+{
+  "agent_name": "cloudsight_support_agent_test1",
+  "agent_id": "6988eb331f4ba39f94846ebf",
+  "agent_purpose": "Test 1: Explains CloudSight product overview and AWS cost management capabilities",
+  "description": "Test 1 response for CloudSight Support Agent - product overview query",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "answer": "string",
+        "topic": "string",
+        "suggested_action": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response about CloudSight.",
+      "data": {
+        "answer": "CloudSight helps you gain real-time visibility into your AWS cloud costs with features like live monitoring, ML-powered forecasting, and automated anomaly detection. You can set up custom budget alerts delivered via Slack or email, and the platform integrates easily using a secure, zero-latency middleware architecture. To get started, simply connect your AWS account, let CloudSight analyze your usage automatically, and you'll receive instant cost insights and alerts. We offer a Free plan for basic needs, a Pro plan for advanced features, and an Enterprise option for large or custom requirements. If you'd like, you can start with the free tier or schedule a demo to explore advanced capabilities.",
+        "topic": "general",
+        "suggested_action": "try free tier or schedule a demo"
+      }
+    },
+    "metadata": {
+      "agent_name": "CloudSight Support Agent",
+      "timestamp": "2024-06-15T14:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T20:01:28.310779",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response about CloudSight.",
+      "data": {
+        "answer": "CloudSight helps you gain real-time visibility into your AWS cloud costs with features like live monitoring, ML-powered forecasting, and automated anomaly detection. You can set up custom budget alerts delivered via Slack or email, and the platform integrates easily using a secure, zero-latency middleware architecture. To get started, simply connect your AWS account, let CloudSight analyze your usage automatically, and you'll receive instant cost insights and alerts. We offer a Free plan for basic needs, a Pro plan for advanced features, and an Enterprise option for large or custom requirements. If you'd like, you can start with the free tier or schedule a demo to explore advanced capabilities.",
+        "topic": "general",
+        "suggested_action": "try free tier or schedule a demo"
+      }
+    },
+    "metadata": {
+      "agent_name": "CloudSight Support Agent",
+      "timestamp": "2024-06-15T14:00:00Z"
+    }
+  }
+}
