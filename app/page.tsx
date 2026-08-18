@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState, useEffect, useRef, useCallback } from 'react'
+import Link from 'next/link'
 import { callAIAgent } from '@/lib/aiAgent'
 import { generateUUID } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
@@ -978,20 +979,24 @@ function FooterSection() {
             <h4 className="text-xs font-semibold text-foreground uppercase tracking-wider mb-4">Product</h4>
             <ul className="space-y-2.5">
               {[
-                { label: 'Features', id: 'features' },
-                { label: 'Pricing', id: 'pricing' },
-                { label: 'Architecture', id: 'architecture' },
-                { label: 'Documentation', id: '' },
+                { label: 'Features', action: 'scroll', id: 'features' },
+                { label: 'Pricing', action: 'scroll', id: 'pricing' },
+                { label: 'Architecture', action: 'scroll', id: 'architecture' },
               ].map((link) => (
                 <li key={link.label}>
                   <button
-                    onClick={() => link.id && scrollTo(link.id)}
+                    onClick={() => scrollTo(link.id)}
                     className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                   >
                     {link.label}
                   </button>
                 </li>
               ))}
+              <li>
+                <Link href="/docs" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                  Documentation
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -999,11 +1004,16 @@ function FooterSection() {
           <div>
             <h4 className="text-xs font-semibold text-foreground uppercase tracking-wider mb-4">Company</h4>
             <ul className="space-y-2.5">
-              {['About', 'Blog', 'Careers', 'Contact'].map((label) => (
-                <li key={label}>
-                  <button className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-                    {label}
-                  </button>
+              {[
+                { label: 'About', href: '/about' },
+                { label: 'Blog', href: '/blog' },
+                { label: 'Careers', href: '/careers' },
+                { label: 'Contact', href: '/contact' },
+              ].map((link) => (
+                <li key={link.label}>
+                  <Link href={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                    {link.label}
+                  </Link>
                 </li>
               ))}
             </ul>
